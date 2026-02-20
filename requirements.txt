@@ -1,0 +1,30 @@
+# AI Employee - Python Dependencies
+# ==================================
+
+# MCP Server Framework
+mcp>=1.0.0
+
+# HTTP Requests (for API integrations)
+requests>=2.31.0
+
+# Twitter API
+tweepy>=4.14.0
+
+# Odoo JSON-RPC (uses requests, included for documentation)
+# No additional packages needed
+
+# Environment Variables (optional, for better secret management)
+python-dotenv>=1.0.0
+
+# ==================================================
+# Optional Dependencies
+# ==================================================
+
+# For enhanced logging
+# python-json-logger>=2.0.0
+
+# For better YAML parsing (if needed)
+# pyyaml>=6.0.0
+
+# For Odoo integration testing
+# xmlrpc-client (included in Python standard library)

@@ -1,0 +1,36 @@
+---
+request_id: req_test_reject_001
+action_type: post_linkedin
+status: rejected
+created_at: 2026-02-17 09:25:00
+rejected_by: manager
+rejected_at: 2026-02-17 09:24:29
+rejection_reason: Content needs review
+---
+
+# Approval Request
+
+**Request ID:** req_test_reject_001
+**Action Type:** post_linkedin
+
+## Parameters
+
+```json
+{
+  "content": "Test post content",
+  "visibility": "public"
+}
+```
+
+## Status
+
+⏳ Pending human approval
+
+
+---
+
+## Decision
+
+**REJECTED** by manager at 2026-02-17 09:24:29
+
+**Reason:** Content needs review

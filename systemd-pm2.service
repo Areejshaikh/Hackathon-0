@@ -1,0 +1,21 @@
+[Unit]
+Description=PM2 process manager for AI Employee
+Documentation=https://pm2.keymetrics.io/
+After=network.target
+
+[Service]
+Type=forking
+User=%i
+LimitNOFILE=infinity
+LimitNPROC=infinity
+LimitCORE=infinity
+Environment=PATH=/usr/bin:/usr/local/bin:/bin:/usr/local/sbin:/usr/sbin
+Environment=PM2_HOME=/home/%i/.pm2
+PIDFile=/home/%i/.pm2/pm2.pid
+Restart=on-failure
+
+ExecStart=/usr/local/lib/node_modules/pm2/bin/pm2 resurrect
+ExecStop=/usr/local/lib/node_modules/pm2/bin/pm2 kill
+
+[Install]
+WantedBy=multi-user.target
